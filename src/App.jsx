@@ -13,7 +13,7 @@ const summaryData = {
   title: "ANDROMEDA-SHOCK-2",
   subtitle: "Personalised Haemodynamic Resuscitation Targeting Capillary Refill Time in Early Septic Shock",
   published: "JAMA, Dec 2025",
-  bluf: "A bedside perfusion-guided resuscitation strategy (targeting Capillary Refill Time) did not reduce mortality compared to usual care, but it successfully reduced the duration of organ support and hospital length of stay.",
+  bluf: "A bedside perfusion-guided resuscitation strategy (targeting Capillary Refill Time) did not reduce mortality compared to usual care, but it reduced the duration of organ support. Hospital stay was not clearly shorter (mean 15.3 vs 16.2 days; difference -0.85, 95% CI -1.80 to 0.10).",
   pico: {
     p: {
       title: "Population",
@@ -47,7 +47,7 @@ const summaryData = {
   protocol: [
     {
       step: "Target",
-      desc: "Normalise Capillary Refill Time (CRT) to ≤ 3 seconds every 30 mins for 6 hours.",
+      desc: "Normalise Capillary Refill Time (CRT) to ≤ 3 seconds, reassessed hourly for 6 hours.",
       icon: Activity
     },
     {
@@ -84,7 +84,7 @@ const summaryData = {
       val: "1.16",
       label: "Win Ratio",
       ci: "95% CI 1.02-1.33; P=.04",
-      interp: "Intervention patients were 16% more likely to have a better outcome."
+      interp: "For every 100 pairs won by usual care, the intervention won 116. This is not a 16% chance of benefit."
     },
     secondary: [
       { label: "Mortality (28 days)", res: "NO DIFFERENCE", detail: "26.5% vs 26.6%" },
@@ -96,7 +96,7 @@ const summaryData = {
     strengths: [
       "Generalisability: Large multicentre trial (86 centres).",
       "Feasibility: Uses standard bedside tools (CRT, Echo).",
-      "Process: High adherence to protocol."
+      "Process: Adherence was audited (deviations in 15% and violations in 6% of the intervention group)."
     ],
     weaknesses: [
       "Unblinded: Potential performance bias.",
@@ -330,7 +330,7 @@ const WinRatioVisual = () => {
         </div>
       </div>
       <p className="text-sm text-center mt-4 text-slate-500 font-medium">
-        Intervention group: <span className="text-emerald-600 font-bold">16% higher probability</span> of a better outcome.
+        Intervention group: <span className="text-emerald-600 font-bold">16% more wins than losses</span> when patients were compared in pairs.
       </p>
     </div>
   );
@@ -523,7 +523,7 @@ export default function App() {
 
           <div className="flex items-center justify-center gap-3 mb-6">
             <span className="px-4 py-1.5 bg-slate-900 text-white text-sm font-bold rounded-full uppercase tracking-widest">Journal Club</span>
-            <span className="text-sm text-slate-500 font-bold border border-slate-200 px-3 py-1.5 rounded-full">EMCRIT SUMMARY</span>
+            <span className="text-sm text-slate-500 font-bold border border-slate-200 px-3 py-1.5 rounded-full">EM EVIDENCE SUMMARY</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-black tracking-tighter text-slate-900 leading-none mb-6">
             ANDROMEDA<br /><span className="text-blue-600">SHOCK-2</span>
